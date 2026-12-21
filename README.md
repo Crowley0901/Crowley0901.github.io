@@ -10,4 +10,4 @@ Create the public repository `Crowley0901.github.io` and upload these files at i
 
 All three source repositories are linked. Add public demo URLs only after verifying deployment. Enterprise Manager and SmartDesk screenshots were captured during passing Chromium CI runs. The DataFlow panel remains an explicitly labeled illustration until a real screenshot is available.
 
-The site avoids a public phone number, and uses only the currently verified GitHub link. Add the verified LinkedIn profile and preferred contact method after Anthony reviews the page.
+The site avoids a public phone number, and uses the GitHub profile and LinkedIn URL supplied by Anthony. Add other contact methods or live demos only after confirming them.
