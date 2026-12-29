@@ -1,0 +1,24 @@
+name: Portfolio browser and accessibility checks
+on:
+  push:
+    paths: ['index.html', 'style.css', 'assets/**', 'tests/**', '.github/workflows/portfolio-checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-browser-captures
+          path: screenshots/
+          if-no-files-found: ignore
